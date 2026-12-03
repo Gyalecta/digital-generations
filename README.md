@@ -110,7 +110,7 @@ Activate it using `source .venv/bin/activate` on macOS/Linux or `.venv\Scripts\a
 
 **4. Run the experiment**
 
-`python main.py`
+`python src/main.py`
 
 **5. Run tests**
 
